@@ -1,0 +1,46 @@
+# include <stdio.h>
+
+void main ()
+ {
+
+float weight;
+
+float height;
+
+float BMI;
+
+printf("Enter your weight (in kg) :-\n");
+
+scanf("%f", &weight);
+
+printf("Enter your height (in m):-\n");
+
+scanf("%f", &height);
+
+BMI = weight/(height*height);
+
+printf("Your BMI is %f ",BMI);
+
+if (BMI < 18.5)
+ {
+printf("You are underweight\n You need to add fats in your diet\n and do some yoga  ");
+}
+
+else if (BMI >= 18.5 && BMI < 24.9)
+ {
+    printf("You are normal\n you are completely fit");
+}
+
+else if (BMI > 25 && BMI <29.9)
+ {
+printf("You are overweight\n You need to do some cardio to loss fats and weight\n and need to control on your diet ");
+}
+else
+ {
+printf("You have obesity\n");
+
+printf("You need to control on diet \nand do heavy cardio to lose some fats and weight and increase your height");
+
+}
+
+}
